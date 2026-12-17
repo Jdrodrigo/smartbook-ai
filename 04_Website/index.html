@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartBook AI - Smart appointment management for small businesses.">
+    <title>SmartBook AI | Smart Appointment Management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">SmartBook<span> AI</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                &#9776;
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="eyebrow">SMART APPOINTMENT MANAGEMENT</p>
+                    <h1>Fewer missed appointments. More time for your business.</h1>
+                    <p>
+                        SmartBook AI is an AI-powered appointment management
+                        platform designed to help small businesses manage
+                        bookings, reduce missed appointments and improve
+                        daily operations.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#pricing" class="btn btn-primary">
+                            View Pricing
+                        </a>
+                        <a href="#features" class="btn btn-secondary">
+                            Explore Features
+                        </a>
+                    </div>
+
+                    <p class="trial-note">
+                        Proposed 30-day free trial for new businesses.
+                    </p>
+                </div>
+
+                <div class="hero-dashboard">
+                    <div class="dashboard-header">
+                        <h3>Appointment Overview</h3>
+                        <span class="demo-label">Demo Data</span>
+                    </div>
+
+                    <div class="dashboard-stats">
+                        <div class="stat">
+                            <span>Appointments</span>
+                            <strong>24</strong>
+                        </div>
+                        <div class="stat">
+                            <span>Confirmed</span>
+                            <strong>20</strong>
+                        </div>
+                        <div class="stat">
+                            <span>At Risk</span>
+                            <strong>4</strong>
+                        </div>
+                    </div>
+
+                    <h4>Upcoming Appointments</h4>
+
+                    <div class="appointment">
+                        <div>
+                            <strong>Haircut</strong>
+                            <p>10:00 AM</p>
+                        </div>
+                        <span class="status confirmed">Confirmed</span>
+                    </div>
+
+                    <div class="appointment">
+                        <div>
+                            <strong>Hair Styling</strong>
+                            <p>11:30 AM</p>
+                        </div>
+                        <span class="status risk">At Risk</span>
+                    </div>
+
+                    <div class="appointment">
+                        <div>
+                            <strong>Beard Trim</strong>
+                            <p>1:00 PM</p>
+                        </div>
+                        <span class="status confirmed">Confirmed</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">OUR FEATURES</p>
+                    <h2>Everything you need to manage appointments</h2>
+                    <p>
+                        Simple tools designed for independent salons,
+                        barbershops and other appointment-based businesses.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <span class="feature-icon">01</span>
+                        <h3>Online Booking</h3>
+                        <p>
+                            Allow customers to book, cancel and reschedule
+                            appointments online.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">02</span>
+                        <h3>Automated Reminders</h3>
+                        <p>
+                            Send email and SMS reminders to help customers
+                            remember their appointments.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">03</span>
+                        <h3>AI Risk Prediction</h3>
+                        <p>
+                            Identify appointments that may have a higher
+                            risk of being missed.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">04</span>
+                        <h3>Smart Waiting List</h3>
+                        <p>
+                            Offer cancelled appointment slots to customers
+                            waiting for an available booking.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">05</span>
+                        <h3>Business Dashboard</h3>
+                        <p>
+                            Manage customer information, appointments and
+                            staff schedules in one place.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">06</span>
+                        <h3>Business Reports</h3>
+                        <p>
+                            Review appointment activity and business
+                            performance to support better decisions.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="section pricing-section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">SUBSCRIPTION PLANS</p>
+                    <h2>Simple and affordable pricing</h2>
+                    <p>Proposed monthly subscription prices in CAD.</p>
+                </div>
+
+                <div class="pricing-grid">
+
+                    <article class="pricing-card">
+                        <h3>Basic</h3>
+                        <p>For small businesses getting started.</p>
+                        <div class="price">
+                            $29.99<span>/month</span>
+                        </div>
+                        <ul>
+                            <li>Online appointment booking</li>
+                            <li>Automated reminders</li>
+                            <li>Appointment management</li>
+                        </ul>
+                        <button class="btn btn-secondary plan-button"
+                            data-plan="Basic">Select Basic</button>
+                    </article>
+
+                    <article class="pricing-card featured">
+                        <p class="plan-label">RECOMMENDED PLAN</p>
+                        <h3>Professional</h3>
+                        <p>For businesses looking to reduce missed bookings.</p>
+                        <div class="price">
+                            $49.99<span>/month</span>
+                        </div>
+                        <ul>
+                            <li>Everything in Basic</li>
+                            <li>AI risk prediction</li>
+                            <li>Smart waiting list</li>
+                        </ul>
+                        <button class="btn btn-primary plan-button"
+                            data-plan="Professional">
+                            Select Professional
+                        </button>
+                    </article>
+
+                    <article class="pricing-card">
+                        <h3>Premium</h3>
+                        <p>For growing appointment-based businesses.</p>
+                        <div class="price">
+                            $79.99<span>/month</span>
+                        </div>
+                        <ul>
+                            <li>Everything in Professional</li>
+                            <li>Advanced business reports</li>
+                            <li>Priority customer support</li>
+                        </ul>
+                        <button class="btn btn-secondary plan-button"
+                            data-plan="Premium">Select Premium</button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container about-content">
+                <div>
+                    <p class="eyebrow">ABOUT US</p>
+                    <h2>Helping small businesses grow</h2>
+                    <p>
+                        SmartBook AI is a proposed Ontario-based business
+                        focused on improving appointment management
+                        through automation and artificial intelligence.
+                    </p>
+                    <p>
+                        Our initial target market includes independent
+                        salons and barbershops in the Greater Toronto Area.
+                        Future expansion may include dental clinics and
+                        automotive service businesses.
+                    </p>
+                </div>
+
+                <div class="mission-card">
+                    <h3>Our Mission</h3>
+                    <p>
+                        To provide affordable and easy-to-use appointment
+                        management tools that help small businesses save
+                        time, reduce missed appointments and improve
+                        customer service.
+                    </p>
+                    <h3>Founding Team</h3>
+                    <p>Jan Daniel Baldovino</p>
+                    <p>Elshan Aliyev</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prototype Section -->
+        <section id="prototype" class="section prototype-section">
+            <div class="container section-heading">
+                <p class="eyebrow">PRODUCT DEMONSTRATION</p>
+                <h2>Experience SmartBook AI</h2>
+                <p>
+                    Explore how the proposed appointment management
+                    dashboard will work through an interactive prototype.
+                </p>
+                <button id="prototypeButton" class="btn btn-primary">
+                    View Application Prototype
+                </button>
+                <p id="prototypeMessage" role="status"></p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container contact-content">
+                <div>
+                    <p class="eyebrow">CONTACT US</p>
+                    <h2>Interested in SmartBook AI?</h2>
+                    <p>
+                        Learn more about our proposed platform and how
+                        it could support your business.
+                    </p>
+                    <p><strong>Location:</strong> Ontario, Canada</p>
+                    <p>
+                        <strong>Initial service area:</strong>
+                        Greater Toronto Area
+                    </p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+
+                    <label for="business">Business Name</label>
+                    <input type="text" id="business" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+
+                    <label for="plan">Interested Plan</label>
+                    <select id="plan">
+                        <option value="">Select a plan</option>
+                        <option value="Basic">Basic</option>
+                        <option value="Professional">Professional</option>
+                        <option value="Premium">Premium</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Submit Demo Inquiry
+                    </button>
+
+                    <p id="formMessage" role="status"></p>
+
+                    <small>
+                        Demonstration only. Information entered here
+                        is not sent to a server.
+                    </small>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <h3>SmartBook AI</h3>
+                <p>Smart appointment management for small businesses.</p>
+            </div>
+            <div>
+                <p>COMP255 - Business Plan Proposal</p>
+                <p>Centennial College</p>
+                <p>Academic business concept demonstration.</p>
+            </div>
+        </div>
+        <p class="copyright">
+            &copy; 2026 SmartBook AI.
+        </p>
+    </footer>
+
+</body>
+</html>
